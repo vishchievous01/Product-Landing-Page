@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #000000;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100px;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  font-family: "Neue Montreal";
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+  text-transform: uppercase;
+  line-height: 100px;
+  color: #ffffff;
+  z-index: 3;
+}
+
+.site-menu {
+  display: flex;
+}
+
+.menu-item {
+  margin-left: 60px;
+}
+
+.container {
+  position: absolute;
+  top: 50vh;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.2);
+  width: 50vw;
+  z-index: 1; /* Behind title text */
+}
+
+.hero-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.title {
+  margin-top: 100px;
+  text-align: center;
+  font-family: "Monument Extended";
+  font-size: 7vw;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #ffffff;
+  overflow: hidden;
+  z-index: 2;
+  position: relative;
+}
+
+.title .letter {
+  display: inline-block;
+  line-height: 1em;
+}
+
+.prev-imgs {
+  position: fixed;
+  bottom: 5em;
+  right: 30px;
+  display: flex;
+  z-index: 2;
+}
+
+.prev-img {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 10px;
+}
+
+/* .prev-1 {
+  background: url("./images/prev-1.png") no-repeat 50% 50%;
+  background-size: cover;
+}
+
+.prev-2 {
+  background: url("./images/prev-2.png") no-repeat 50% 50%;
+  background-size: cover;
+}
+
+.prev-3 {
+  background: url("./images/prev-3.png") no-repeat 50% 50%;
+  background-size: cover;
+} */
+
+.buy-now-cta {
+  position: fixed;
+  bottom: 4em;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+.buy-now-cta button {
+  background: rgba(28, 28, 28);
+  outline: none;
+  color: #fff;
+  border-radius: 12px;
+  font-family: "Neue Montreal";
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.info {
+  position: fixed;
+  bottom: 10em;
+  left: 40px;
+  width: 400px;
+  z-index: 2;
+}
+
+.info p {
+  color: #5e5e5e;
+  font-family: "Neue Montreal";
+  text-transform: uppercase;
+  padding: 10px 20px;
+  font-size: 12px;
+}
+
+.marquee {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  z-index: 2;
+  background: #000;
+  display: flex;
+  align-items: center;
+}
+
+.marquee span {
+  font-family: "Monument Extended";
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #fff;
+  font-size: 2em;
+  padding-left: 0;
+  animation: marquee-animation 80s linear infinite;
+}
+
+@keyframes marquee-animation {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
